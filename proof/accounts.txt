@@ -1,0 +1,7 @@
+ali353 : sales353
+sara353 : sales353
+omar353 : hr353
+zara353 : hr353
+drwxrws--- 2 root sales353 4096 Jan  1 19:11 /srv/sales353
+drwxrws--- 2 root hr353 4096 Jan  1 19:11 /srv/hr353
+drwx------ 2 root root 4096 Jan  1 19:11 /srv/backups
