@@ -1,0 +1,2 @@
+30 2 * * * /bin/bash /home/abu_bakar/csc4726-final-2312353/backup.sh sales353
+30 2 * * * /bin/bash /home/abu_bakar/csc4726-final-2312353/backup.sh hr353
